@@ -9,7 +9,7 @@ If the above link does not work, remember the link is of version raspbian-2018-0
 - set IP in desktop dialogue.
 - reboot
 
-windows 远程连接登录树莓派桌面设置步骤
+**windows 远程连接登录树莓派桌面设置步骤**
 
 1、树莓派官方的操作系统默认是不支持windows远程登录功能的，需要安装xrdp,具体操作是树莓派开发板上电连接好网络后，ssh登录到树莓派，执行命令
 
@@ -22,6 +22,6 @@ sudo apt-get install tightvncserver xrdp
 
 2、安装完成后执行命令sudo /etc/init.d/xrdp restart 重启xrdp服务，输入命令netstat  -tnl ，检查3350 3389 5910 这三个端口处于LISTEN，一般就没问题了。
 
-触摸屏单击打开文件的设置
+**触摸屏单击打开文件的设置**
 
 将 /home/pi/.config/libfm.conf file文件中的第5行single_click=0修改为single_click=1即可
