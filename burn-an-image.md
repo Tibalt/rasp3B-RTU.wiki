@@ -8,3 +8,13 @@ If the above link does not work, remember the link is of version raspbian-2018-0
 - Open the ssh by sudo raspi-config->5->p2
 - set IP in desktop dialogue.
 - reboot
+windows 远程连接登录树莓派桌面设置步骤
+1、树莓派官方的操作系统默认是不支持windows远程登录功能的，需要安装xrdp,具体操作是树莓派开发板上电连接好网络后，ssh登录到树莓派，执行命令
+
+sudo apt-get install xrdp
+
+sudo apt-get purge tightvnc xrdp
+
+sudo apt-get install tightvncserver xrdp
+注：忘了哪条命令出现无法找到文件要更新之类的，按其提示操作。
+2、安装完成后执行命令sudo /etc/init.d/xrdp restart 重启xrdp服务，输入命令netstat  -tnl ，检查3350 3389 5910 这三个端口处于LISTEN，一般就没问题了。
