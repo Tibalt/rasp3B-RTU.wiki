@@ -10,6 +10,7 @@ If the above link does not work, remember the link is of version raspbian-2018-0
 - reboot
 
 windows 远程连接登录树莓派桌面设置步骤
+
 1、树莓派官方的操作系统默认是不支持windows远程登录功能的，需要安装xrdp,具体操作是树莓派开发板上电连接好网络后，ssh登录到树莓派，执行命令
 
 sudo apt-get install xrdp
