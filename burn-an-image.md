@@ -21,3 +21,7 @@ sudo apt-get install tightvncserver xrdp
 注：忘了哪条命令出现无法找到文件要更新之类的，按其提示操作。
 
 2、安装完成后执行命令sudo /etc/init.d/xrdp restart 重启xrdp服务，输入命令netstat  -tnl ，检查3350 3389 5910 这三个端口处于LISTEN，一般就没问题了。
+
+触摸屏单击打开文件的设置
+
+将 /home/pi/.config/libfm.conf file文件中的第5行single_click=0修改为single_click=1即可
