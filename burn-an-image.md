@@ -24,4 +24,4 @@ sudo apt-get install tightvncserver xrdp
 
 **触摸屏单击打开文件的设置**
 
-将 /home/pi/.config/libfm.conf file文件中的第5行single_click=0修改为single_click=1即可
+将 /home/pi/.config/libfm.conf file文件中的第5行single_click=0修改为single_click=1,然后sudo reboot即可
