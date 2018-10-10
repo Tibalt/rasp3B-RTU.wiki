@@ -24,4 +24,7 @@ sudo apt-get install tightvncserver xrdp
 
 **触摸屏单击打开文件的设置**
 
-将 /home/pi/.config/libfm.conf file文件中的第5行single_click=0修改为single_click=1,然后sudo reboot即可
+将 /home/pi/.config/libfm.conf file文件中的第5行single_click=0修改为single_click=1,然后sudo reboot即可。
+**How do I make serial work on the Raspberry Pi3 , Pi3B+, PiZeroW**
+
+run *sudo raspi-config *Select *Interfacing Options / Serial *then specify if you want a **Serial console (probably no)** then if you want the Serial Port **hardware enabled (probably yes). **Then use */dev/serial0 *in any code which accesses the Serial Port。
