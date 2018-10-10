@@ -28,4 +28,4 @@ sudo apt-get install tightvncserver xrdp
 
 **How do I make serial work on the Raspberry Pi3 , Pi3B+, PiZeroW**
 
-run *sudo raspi-config* Select  *Interfacing Options / Serial* then specify if you want a    **Serial console (probably no)**  then if you want the Serial Port  **hardware enabled (probably yes).** Then use  */dev/serial0 * in any code which accesses the Serial Port。
+run ***sudo raspi-config*** Select  ***Interfacing Options / Serial*** then specify if you want a    **Serial console (probably no)**  then if you want the Serial Port  **hardware enabled (probably yes).** Then use  ***/dev/serial0*** in any code which accesses the Serial Port。
