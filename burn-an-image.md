@@ -28,17 +28,17 @@ If the above link does not work, google raspbian-2018-06-29 by yourself.
 * reboot
 
 
-*  Force Raspberry Pi display through HDMI
+**Force Raspberry Pi display through HDMI**
  *  connect to your Raspberry Pi via SSH and modify with your favorite text editor (here we will use nano) the file */boot/config.txt*.
 *  Open the Raspberry Pi configuration file for editing with this command:
 `sudo nano /boot/config.txt`
 *  Use arrows to get to the end of the file and add these 3 lines:
 
-`#Always force HDMI output and enable HDMI sound
+`#Always force HDMI output and enable HDMI sound`
 
-hdmi_force_hotplug=1
+`hdmi_force_hotplug=1`
 
-hdmi_drive=2`
+`hdmi_drive=2`
 
 *  uncommenting the line hdmi_safe=1
 *  Save the changes by pressing CTRL + O
