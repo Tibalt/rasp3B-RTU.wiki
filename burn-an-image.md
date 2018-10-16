@@ -1,6 +1,6 @@
 * Download the tool in below link.
 https://etcher.io/
-* flash the raspbian image with etcher downloaded from below link.
+* flash the raspbian image with etcher downloaded from below link.注：烧写镜像文件或压缩文件均可
 http://downloads.raspberrypi.org/raspbian/images/raspbian-2018-06-29/
 If the above link does not work, google raspbian-2018-06-29 by yourself.
 * You need a rasp 3B or 3B+, HDMI cable, display, mouse and keyboard to go further.
