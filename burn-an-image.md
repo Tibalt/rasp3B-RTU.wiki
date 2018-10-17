@@ -46,4 +46,9 @@ If the above link does not work, google raspbian-2018-06-29 by yourself.
 *  reboot your Rapberry Pi
 
 **TF卡备份系统**
+*  需要鼠标、键盘、HUMI显示器、USB SD卡读写器、树莓派3B+
+*  将USB SD卡读写器接入至树莓派3B+上，插入空TF卡。
+*  开机后，在桌面上打开附件中的SD card copier工具，选择
+> COPY form device  和
+> copy to device 
 
