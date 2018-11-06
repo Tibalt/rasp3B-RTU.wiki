@@ -38,6 +38,7 @@ If the above link does not work, google raspbian-2018-06-29 by yourself.
 *  注：树莓派3B+的HDMI接口默认是智能控制的，上电时会扫描HDMI接口上是否接有显示器，因HDMI接口显示器的开机延时导致开机时树莓派检测不到显示器，导致自动关闭HDMI接口。
 
 1.2. 远程桌面登录设置 
+
     *  树莓派官方的操作系统默认是不支持windows远程登录功能的，需要安装xrdp,具体操作：ssh登录到树莓派，执行以下命令
 
     `sudo apt-get install xrdp
