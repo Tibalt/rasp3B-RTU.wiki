@@ -7,7 +7,7 @@ The setup of below chips:
 - [sc16is752](sc16is752)
 
 Before move to SW API, see below for Rasp 3B+ pinout:
-![image](/uploads/e3737ba50af4fe5049d5dd7377f26a43/image.png) 
+![gpio](https://github.com/Tibalt/rasp3B-RTU/blob/master/gpio.png) 
 
 
 Software API(Be aware that the numbers follows BCM number, run *#gpio readall* to see pinouts on raspbian):
