@@ -10,7 +10,7 @@ Before move to SW API, see below for Rasp 3B+ pinout:
 ![image](/uploads/e3737ba50af4fe5049d5dd7377f26a43/image.png) 
 
 
-Software API(Be aware that the numbers follows BCM number, run #gpio readall to see pinouts on raspbian):
+Software API(Be aware that the numbers follows BCM number, run *#gpio readall* to see pinouts on raspbian):
 - 3 RS232s and 5 RS485s
 
 Super easy, just make use of the standard linux API for serial port operations.
