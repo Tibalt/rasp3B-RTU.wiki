@@ -1,4 +1,5 @@
-First of all, you need to [burn an image](burn an image).
+First of all, you need to get a tf card following below instructions.
+[https://github.com/Tibalt/rasp3B-RTU/wiki/burn-an-image](burn an image)
 
 The setup of below chips:
 
