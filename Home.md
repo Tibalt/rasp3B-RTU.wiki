@@ -2,7 +2,7 @@ First of all, you need to get a tf card following below instructions.
 [burn an image](https://github.com/Tibalt/rasp3B-RTU/wiki/burn-an-image)
 
 Before move to SW API, see below for Rasp 3B+ pinout:
-![gpio](https://github.com/Tibalt/rasp3B-RTU/blob/master/gpio.png) 
+![gpio](https://github.com/Tibalt/rasp3B-RTU/blob/master/images/gpio.png) 
 
 
 Software API(Be aware that the numbers follows BCM number, run *#gpio readall* to see pinouts on raspbian):
