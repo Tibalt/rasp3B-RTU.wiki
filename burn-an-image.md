@@ -61,6 +61,4 @@ If the above link does not work, google raspbian-2018-06-29 by yourself.
 *  将USB SD卡读写器接入至树莓派3B+上，插入空TF卡。
 *  开机后，在桌面上打开附件中的SD card copier工具，选择*copy form device*和*copy to device*,*copy to device*下拉菜单里一般有四个SD分区，经测试选择使用分区-3，选择其他分区操作时，会提示不能向目标盘写。
 *  注：测试远程桌面无法使用SD card copier工具
-   
-
-![SD_card_copier](/uploads/eeb7ec0ef8b541bced55f9b6903413ff/SD_card_copier.png)
+   ![](https://github.com/Tibalt/rasp3B-RTU/blob/master/images/SDCopier.png)
