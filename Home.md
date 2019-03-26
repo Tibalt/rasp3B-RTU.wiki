@@ -5,7 +5,9 @@ Before move to SW API, see below for Rasp 3B+ pinout:
 ![gpio](https://github.com/Tibalt/rasp3B-RTU/blob/master/images/gpio.png) 
 
 
-Software API(Be aware that the numbers follows BCM number, run *#gpio readall* to see pinouts on raspbian):
+## Software API
+
+Be aware that the numbers follows BCM number, run *#gpio readall* to see pinouts on raspbian):
 - 3 RS232s and 5 RS485s
 
 Super easy, just make use of the standard linux API for serial port operations.The 8 serial port files are
@@ -51,5 +53,11 @@ NOT SUPPORTED YET.
 - IR 
 
 The IR receiver/sender can be connected to GPIO 26 and GPIO 21. And use Pigpio to control them to send/receive data on 38KHz.
+
+##steps to write a software with tracking system（追踪系统）data upload support
+
+- get the basic software functions done
+- send data to redis in rasp
+- send data to aliyun
 
 
