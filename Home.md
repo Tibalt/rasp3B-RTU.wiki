@@ -8,10 +8,24 @@ Before move to SW API, see below for Rasp 3B+ pinout:
 Software API(Be aware that the numbers follows BCM number, run *#gpio readall* to see pinouts on raspbian):
 - 3 RS232s and 5 RS485s
 
-Super easy, just make use of the standard linux API for serial port operations.
+Super easy, just make use of the standard linux API for serial port operations.The 8 serial port files are
+/dev/ttySC0 ~ /dev/ttySC7. 
+
+232-1=> ttySC3
+232-2=> ttySC0
+232-3=> ttySC1
+
+485-1 => ttySC6
+485-2 => ttySC7
+485-3 => ttySC4
+485-4 => ttySC5
+485-5 => ttySC2
+
 - DI&relay
  
-We have one nodejs program(cat_gpio.js) to export all the GPIO from both mother board and extension board. Then you can manipulate the DI&DO with GPIO Linux "standard" operations.
+We have one nodejs program(cat_gpio.js) to export all the GPIO in both mother board and extension board. Then you can manipulate the DI&DO with GPIO Linux "standard" operations. If all the extension board are connected correctly, the output of gpio.js is  
+
+![](https://github.com/Tibalt/rasp3B-RTU/blob/master/images/showgpio.png)
 
 - 4 optocoupler output
  
