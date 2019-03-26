@@ -12,13 +12,19 @@ Super easy, just make use of the standard linux API for serial port operations.T
 /dev/ttySC0 ~ /dev/ttySC7. 
 
 232-1=> ttySC3
+
 232-2=> ttySC0
+
 232-3=> ttySC1
 
 485-1 => ttySC6
+
 485-2 => ttySC7
+
 485-3 => ttySC4
+
 485-4 => ttySC5
+
 485-5 => ttySC2
 
 - DI&relay
