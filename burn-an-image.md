@@ -1,3 +1,17 @@
+**0. TF卡复制系统**
+
+如果你有现成的种子卡，可以直接“卡复制”得到新的tf卡。所以请注意保管好种子卡哦！
+*  需要鼠标、键盘、HUMI显示器、USB SD卡读写器、树莓派3B+
+*  将USB SD卡读写器接入至树莓派3B+上，插入空TF卡。
+*  开机后，在桌面上打开附件中的SD card copier工具，选择*copy form device*和*copy to device*,*copy to device*，当使用如下读卡器时，
+
+![](https://github.com/Tibalt/rasp3B-RTU/blob/master/images/kinston_reader.png)
+
+下拉菜单里一般有四个SD分区，经测试选择使用分区-3，选择其他分区操作时，会提示不能向目标盘写。
+
+*  注：测试远程桌面无法使用SD card copier工具
+   ![](https://github.com/Tibalt/rasp3B-RTU/blob/master/images/SDCopier.png)
+
 **一：烧写Image文件及基本参数配置**
 
 * Download the tool in below link.
@@ -56,11 +70,4 @@ If the above link does not work, google raspbian-2018-06-29 by yourself.
     将 /home/pi/.config/libfm.conf file文件中的第5行single_click=0修改为single_click=1,然后sudo reboot即可。
 至此，树莓工装的整个系统烧写及设置全部完成。整个过程相当繁琐。我们可以使用TF拷贝功能，将整个流程简化成一个简单的TF卡拷贝。具体步骤见***TF卡复制系统***
 
-**TF卡复制系统**
-*  需要鼠标、键盘、HUMI显示器、USB SD卡读写器、树莓派3B+
-*  将USB SD卡读写器接入至树莓派3B+上，插入空TF卡。
-*  开机后，在桌面上打开附件中的SD card copier工具，选择*copy form device*和*copy to device*,*copy to device*下拉菜单里一般有四个SD分区，经测试选择使用分区-3，选择其他分区操作时，会提示不能向目标盘写。
-*  注：测试远程桌面无法使用SD card copier工具
-   
 
-![SD_card_copier](/uploads/eeb7ec0ef8b541bced55f9b6903413ff/SD_card_copier.png)
