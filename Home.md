@@ -49,6 +49,7 @@ Switch the GPIO output with frequency up to 200KHz! But you cannot achieve it wi
 NOT SUPPORTED YET.
 
 - IR 
+
 The IR receiver/sender can be connected to GPIO 26 and GPIO 21. And use Pigpio to control them to send/receive data on 38KHz.
 
 
