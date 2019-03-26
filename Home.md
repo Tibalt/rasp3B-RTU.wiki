@@ -29,14 +29,20 @@ Super easy, just make use of the standard linux API for serial port operations.T
 
 - DI&relay
  
-We have one nodejs program(cat_gpio.js) to export all the GPIO in both mother board and extension board. Then you can manipulate the DI&DO with GPIO Linux "standard" operations. If all the extension board are connected correctly, the output of gpio.js is  
+We have one nodejs program([cat_gpio.js](https://github.com/Tibalt/rasp3B-RTU/blob/master/nodejs/cat_gpio.js)) to export all the GPIO in both mother board and extension board. Then you can manipulate the DI&DO with GPIO Linux "standard" operations. If all the extension board are connected correctly, the output of cat_gpio.js is  
 
 ![](https://github.com/Tibalt/rasp3B-RTU/blob/master/images/showgpio.png)
 
+When software cares a lot of GPIOs, the polling obviously is not a good way to go. The GPIO 7(/sys/class/gpio/gpio7) is used as interrupt pin for all the max7312 so that software could monitor GPIO 7 to know if one of the DI is changed. Then software has to do polling. 
+
+See [js code](https://github.com/Tibalt/rasp3B-RTU/blob/master/nodejs/epoll.js) for interrupt example.
+
+
+
 - 4 optocoupler output
  
-Switch the output with frequency up to 200KHz! But you cannot achieve it with normal GPIO operations. Pigpio is the library you have to use. Visit [http://abyz.me.uk/rpi/pigpio/](link) for details.
-*BE AWARE* that Pigpio cannot be used for relay gpio. 
+Switch the GPIO output with frequency up to 200KHz! But you cannot achieve it with normal GPIO operations. Pigpio is the library you have to use. Visit [http://abyz.me.uk/rpi/pigpio/](link) for details.
+*BE AWARE* that relay GPIO switch speed is limited by the mechanical part of relay.   
 
 - 1 RTC alarm output
 
