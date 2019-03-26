@@ -54,7 +54,7 @@ NOT SUPPORTED YET.
 
 The IR receiver/sender can be connected to GPIO 26 and GPIO 21. And use Pigpio to control them to send/receive data on 38KHz.
 
-##steps to write a software with tracking system（追踪系统）data upload support
+## steps to write a software with tracking system（追踪系统）data upload support
 
 - get the basic software functions done
 - send data to redis in rasp
