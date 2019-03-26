@@ -1,12 +1,5 @@
 First of all, you need to get a tf card following below instructions.
 [burn an image](https://github.com/Tibalt/rasp3B-RTU/wiki/burn-an-image)
-[burn an image](burn an image)
-
-The setup of below chips:
-
-- [MAX7312](Max7312)
-- [8025](8025)
-- [sc16is752](sc16is752)
 
 Before move to SW API, see below for Rasp 3B+ pinout:
 ![gpio](https://github.com/Tibalt/rasp3B-RTU/blob/master/gpio.png) 
