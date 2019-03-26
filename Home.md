@@ -1,4 +1,4 @@
-First of all, you need to get a tf card following below instructions.
+First of all, you need to get a tf card following instructions in the below link.
 [burn an image](https://github.com/Tibalt/rasp3B-RTU/wiki/burn-an-image)
 
 Before move to SW API, see below for Rasp 3B+ pinout:
