@@ -56,9 +56,15 @@ The IR receiver/sender can be connected to GPIO 26 and GPIO 21. And use Pigpio t
 
 ## steps to write a software with tracking system（追踪系统）data upload support
 
+- the deployment of environment
 - login 
 - get the basic software functions done
 - send data to redis in rasp
 - send data to aliyun
+
+- the deployment of environment(环境部署)
+
+Redis安装和ProtraceContab服务部署（参见环境部署viki链接：https://github.com/Tibalt/rasp3B-RTU/wiki/Home/_edit）
+
 
 
