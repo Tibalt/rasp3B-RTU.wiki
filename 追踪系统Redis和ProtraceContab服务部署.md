@@ -14,14 +14,13 @@
 用instsrv.exe /srvany.exe 注册windows 服务方法：
 
     1. 将脚本拷贝到相应的目录下，打开命令窗口，注册服务： x:/xxx/instsrv 服务名 x:/xxx/srvany.exe (注意得使用"/")  -------- 将srvany.exe 注册成系统服务
-　　2. regedit打开注册表
-　　3. 进入HKEY_LOCAL_MACHINE/SYSTEM/CurrentControlSet/Services/服务名
-　　4. 右键-新建-项 填入 Parameters
-　　5. 打开Parameters,右键-新建-字符串值 Application
-　　6. 双击Application 填入 应用程序的绝对路径，D:\protracecrontab\saveGz.bat
-　　7. 右键-新建-字符串值AppDirectory
-　　8. 双击AppDirectory 填入 应用程序的工作目录，D:\protracecrontab
-　　----------- 通过srvany.exe 启动注册表中定义的.exe 应用
-　　9. 启动服务
+    2. regedit打开注册表
+    3. 进入HKEY_LOCAL_MACHINE/SYSTEM/CurrentControlSet/Services/服务名
+    4. 右键-新建-项 填入 Parameters
+    5. 打开Parameters,右键-新建-字符串值 Application
+    6. 双击Application 填入 应用程序的绝对路径，如D:\protracecrontab\saveGz.bat
+    7. 右键-新建-字符串值AppDirectory
+    8. 双击AppDirectory 填入 应用程序的工作目录，如D:\protracecrontab，通过srvany.exe 启动注册表中定义的.exe 应用
+    9. 启动服务
 
 
