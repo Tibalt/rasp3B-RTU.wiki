@@ -107,11 +107,11 @@ Redis和ProtraceContab服务部署（参见环境部署viki链接：https://gith
 
 - prepare to send data to aliyun
 
-联系追踪系统数据库维护人员，商定工装软件测试结果上传至追踪系统后存储表结构字段信息
+联系追踪系统数据库维护人员，商定工装软件测试结果上传至追踪系统后存储表结构字段信息，为测试结束后组织结果上传内容做准备。
 
 - send data to redis in rasp 
 
-测试结束后，根据工装上传的字段信息，组织测试结果内容，发送至redis服务，通过后台ProtraceContab服务进而将测试结果传送至追踪系统数据库进行存储。
+测试结束后，根据工装上传的字段信息，组织测试结果内容，发送至redis服务，结果上传至redis成功后，后台ProtraceContab服务会将测试结果传送至追踪系统数据库进行存储。
 
 
 
