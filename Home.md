@@ -58,7 +58,9 @@ The IR receiver/sender can be connected to GPIO 26 and GPIO 21. And use Pigpio t
 
 - the deployment of environment(环境部署)
 
-Redis和ProtraceContab服务部署（参见环境部署viki链接：https://github.com/Tibalt/rasp3B-RTU/wiki/%E8%BF%BD%E8%B8%AA%E7%B3%BB%E7%BB%9FRedis%E5%92%8CProtraceContab%E6%9C%8D%E5%8A%A1%E9%83%A8%E7%BD%B2）
+Redis和ProtraceContab服务部署
+
+参见环境部署viki链接：
 https://github.com/Tibalt/rasp3B-RTU/wiki/%E8%BF%BD%E8%B8%AA%E7%B3%BB%E7%BB%9FRedis%E5%92%8CProtraceContab%E6%9C%8D%E5%8A%A1%E9%83%A8%E7%BD%B2
 
 - login 
