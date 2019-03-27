@@ -56,15 +56,55 @@ The IR receiver/sender can be connected to GPIO 26 and GPIO 21. And use Pigpio t
 
 ## steps to write a software with tracking system（追踪系统）data upload support
 
-- the deployment of environment
+- the deployment of environment(环境部署)
+
+Redis和ProtraceContab服务部署（参见环境部署viki链接：https://github.com/Tibalt/rasp3B-RTU/wiki/Home/_edit）
+
 - login 
+    
+登录追踪系统验证操作者用户信息
+
+    //usr:待验证用户信息
+    //pwd:待验证用户登录密码信息（首次企业微信扫码追踪系统设置）
+    QString url = QString::fromLocal8Bit("http://trace.csgpower.com.cn/httpclient/validate.do?username=%1&password=%2").arg(usr).arg(pwd);
+    QByteArray result =pHttpClient->GetLoginInfo(url);
+    QJsonObject object = AppInit::Instance()->GetJsonObjectFromString(result);
+    QString reason;
+    if(object.contains("reason")){
+        reason = object.value("reason").toString();
+    }
+    if(!reason.contains(QString::fromLocal8Bit("成功"))){
+        //用户名或密码错误！
+    }
+    else{
+        //用户名密码正确，获取登录成功的操作人员信息，存储以备上传工装测试数据时使用
+    }
+
+
+    //http登录请求发出
+    GetLoginInfo(const QString &url)
+    {
+        QNetworkRequest request;
+        QByteArray replyData;
+        request.setUrl(QUrl(url));
+        QNetworkReply* reply = m_manager->get(request);
+        waitForFinish(reply);
+        int statusCode = reply->attribute(QNetworkRequest::HttpStatusCodeAttribute).toInt();
+        if(reply->error() == QNetworkReply::NoError && statusCode == 200){
+            replyData = reply->readAll();
+        }
+        return replyData;
+     }
+
+
+
+
+
 - get the basic software functions done
 - send data to redis in rasp
 - send data to aliyun
 
-- the deployment of environment(环境部署)
 
-Redis安装和ProtraceContab服务部署（参见环境部署viki链接：https://github.com/Tibalt/rasp3B-RTU/wiki/Home/_edit）
 
 
 
