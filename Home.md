@@ -97,14 +97,21 @@ Redis和ProtraceContab服务部署（参见环境部署viki链接：https://gith
      }
 
 
-
-
-
 - get the basic software functions done
-- send data to redis in rasp
-- send data to aliyun
 
+完成工装测试功能开发。
 
+工装测试流程执行前，连接redis服务（redis服务端口：6379）
+
+如果redis安装时设置了登录密码，建立redis连接后需要发送密码请求（"AUTH *(pwd)"）;若未设置密码，无需此操作
+
+- prepare to send data to aliyun
+
+联系追踪系统数据库维护人员，商定工装软件测试结果上传至追踪系统后存储表结构字段信息
+
+- send data to redis in rasp 
+
+测试结束后，根据工装上传的字段信息，组织测试结果内容，发送至redis服务，通过后台ProtraceContab服务进而将测试结果传送至追踪系统数据库进行存储。
 
 
 
