@@ -67,7 +67,7 @@ Redis和ProtraceContab服务部署（参见环境部署viki链接：https://gith
     //usr:待验证用户信息
     //pwd:待验证用户登录密码信息（首次企业微信扫码追踪系统设置）
     QString url = QString::fromLocal8Bit("http://trace.csgpower.com.cn/httpclient/validate.do?username=%1&password=%2").arg(usr).arg(pwd);
-    QByteArray result =pHttpClient->GetLoginInfo(url);
+    QByteArray result =GetLoginInfo(url);
     QJsonObject object = AppInit::Instance()->GetJsonObjectFromString(result);
     QString reason;
     if(object.contains("reason")){
